@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'kr.quiz.cancer'
+    compileSdk 34
+    defaultConfig {
+        applicationId "kr.quiz.cancer"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    buildTypes { release { minifyEnabled false } }
+}
